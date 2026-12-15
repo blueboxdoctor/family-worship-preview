@@ -232,13 +232,31 @@
     update();
   })();
 
-  /* ---------- Hymn "play" placeholders ---------- */
-  $$("[data-play]").forEach(function (btn) {
+  /* ---------- Printables: "Print" buttons ---------- */
+  $$("[data-print]").forEach(function (btn) {
+    btn.addEventListener("click", function () { window.print(); });
+  });
+
+  /* ---------- Click-to-load video ----------
+     Nothing is requested from Vimeo until the person clicks: the page ships a
+     local poster image and a plain link. On click we swap in the player iframe
+     (dnt=1 asks Vimeo not to track the session). */
+  $$("[data-video-id]").forEach(function (wrap) {
+    var btn = $("button", wrap);
+    if (!btn) return;
     btn.addEventListener("click", function () {
-      var status = doc.getElementById(btn.getAttribute("data-play"));
-      var on = btn.getAttribute("aria-pressed") === "true";
-      btn.setAttribute("aria-pressed", on ? "false" : "true");
-      if (status) status.textContent = on ? "" : "Preview: the hymn recording will play here on the live site.";
+      var id = String(wrap.getAttribute("data-video-id")).replace(/[^0-9]/g, "");
+      if (!id) return;
+      var iframe = doc.createElement("iframe");
+      iframe.src = "https://player.vimeo.com/video/" + id + "?autoplay=1&dnt=1&title=0&byline=0&portrait=0";
+      iframe.title = wrap.getAttribute("data-video-title") || "Video";
+      iframe.allow = "autoplay; fullscreen; picture-in-picture";
+      iframe.setAttribute("allowfullscreen", "");
+      iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+      wrap.innerHTML = "";
+      wrap.appendChild(iframe);
+      wrap.classList.add("is-playing");
+      iframe.focus();
     });
   });
 

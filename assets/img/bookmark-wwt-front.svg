@@ -1,27 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 600" width="200" height="600" role="img" aria-labelledby="title">
-  <title id="title">We Worship Together bookmark, front: The best seat in church is next to you. Let them grow up worshiping with you.</title>
+  <title id="title">We Worship Together bookmark, front: a family side by side in a pew under an arched church window. The best seat in church is next to you. Let them grow up worshiping with you. A Faith They See.</title>
   <rect width="200" height="600" rx="12" fill="#9CC3D5"/>
-  <circle cx="100" cy="36" r="9" fill="#F7F2E9"/>
-  <circle cx="100" cy="36" r="5" fill="#7FAEC4"/>
-  <text x="100" y="92" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#1F2A2E">WE WORSHIP TOGETHER</text>
-  <!-- pew motif: two figures side by side, from behind -->
-  <g transform="translate(100 176)">
-    <circle r="46" fill="#B6D3E1"/>
-    <path d="M-30 30 v-20 a 18 18 0 0 1 36 0 v20z" fill="#4B5D3A"/><circle cx="-12" cy="-18" r="12" fill="#3A2C24"/>
-    <path d="M8 30 v-12 a 12 12 0 0 1 24 0 v12z" fill="#F2B441"/><circle cx="20" cy="-6" r="9" fill="#5A3B2A"/>
-    <rect x="-40" y="26" width="80" height="10" rx="4" fill="#A97A45"/>
-  </g>
+  <circle cx="100" cy="30" r="7" fill="#F7F2E9"/>
+  <text x="100" y="62" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.8" fill="#1F2A2E">WE WORSHIP TOGETHER</text>
+  <path d="M40 236 V140 C40 104 66 84 100 78 C134 84 160 104 160 140 V236 Z" fill="#FFFDF8" opacity=".55"/>
+  <path d="M100 98 V146 M84 114 H116" stroke="#FFFDF8" stroke-width="8" stroke-linecap="round"/>
+  <rect x="63.5" y="184.4" width="9.0" height="10.8" rx="3.6" fill="#E9C3A0"/><path d="M41.0 224 C41.0 200.6 50.0 191.6 68.0 191.6 C86.0 191.6 95.0 200.6 95.0 224 Z" fill="#4B5D3A"/><circle cx="68" cy="177.2" r="13.5" fill="#3A2C24"/><rect x="97.8" y="195.8" width="6.4" height="7.7" rx="2.6" fill="#E9C3A0"/><path d="M81.8 224 C81.8 207.4 88.2 201.0 101.0 201.0 C113.8 201.0 120.2 207.4 120.2 224 Z" fill="#F2B441"/><path d="M108.0 188.2 q5.8 5.1 1.9 15.4" stroke="#6B4A33" stroke-width="4.5" stroke-linecap="round" fill="none"/><circle cx="101" cy="190.7" r="9.6" fill="#6B4A33"/><rect x="129.5" y="184.4" width="9.0" height="10.8" rx="3.6" fill="#E9C3A0"/><path d="M107.0 224 C107.0 200.6 116.0 191.6 134.0 191.6 C152.0 191.6 161.0 200.6 161.0 224 Z" fill="#FFFDF8"/><path d="M120.5 177.2 C118.7 197.0 122.3 204.2 128.6 206.0 L139.4 206.0 C145.7 204.2 149.3 197.0 147.5 177.2 Z" fill="#5A3B2A"/><circle cx="134" cy="177.2" r="13.5" fill="#5A3B2A"/>
+  <rect x="34" y="220" width="132" height="14" rx="5" fill="#8B5E34"/>
+  <rect x="34" y="232" width="132" height="10" fill="#A97A45"/>
   <g font-family="Fraunces, Georgia, serif" font-weight="700" fill="#1F2A2E" text-anchor="middle" font-size="25">
-    <text x="100" y="278">The best</text>
-    <text x="100" y="308">seat in</text>
-    <text x="100" y="338">church is</text>
-    <text x="100" y="368">next to you.</text>
+    <text x="100" y="292">The best</text><text x="100" y="322">seat in</text><text x="100" y="352">church is</text><text x="100" y="382">next to you.</text>
   </g>
-  <path d="M70 398 H130" stroke="#1F2A2E" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M76 410 H124" stroke="#1F2A2E" stroke-width="2.5" stroke-linecap="round"/>
   <g font-family="Fraunces, Georgia, serif" font-size="15" font-weight="600" fill="#1F2A2E" text-anchor="middle">
-    <text x="100" y="432">Let them grow up</text>
-    <text x="100" y="453">worshiping</text>
-    <text x="100" y="474">with you.</text>
+    <text x="100" y="442">Let them grow up</text><text x="100" y="462">worshiping</text><text x="100" y="482">with you.</text>
   </g>
   <text x="100" y="560" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="15" font-weight="700" fill="#1F2A2E">A Faith They See.</text>
 </svg>
