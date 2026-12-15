@@ -198,34 +198,37 @@
     });
   });
 
-  /* ---------- Sticky mobile CTA: appears after the hero scrolls away ---------- */
+  /* ---------- Sticky mobile CTA ----------
+     Shows only once the hero FORM has scrolled above the viewport; hides again
+     while the closing CTA/bottom section ([data-hide-sticky]) or the footer is
+     on screen. The bar is purely additive (the page keeps working without it),
+     and body gets bottom padding so it never permanently covers content. */
   (function stickyCta() {
     var bar = $(".sticky-cta");
     var hero = $("[data-hero]");
-    if (!bar || !hero || !("IntersectionObserver" in window)) return;
+    if (!bar || !hero) return;
+    var heroForm = $(".form-panel", hero) || hero;
+    var blockers = $$("[data-hide-sticky], .site-footer");
+    var mq = window.matchMedia("(max-width: 899px)");
     bar.hidden = false;
     doc.body.classList.add("has-sticky-cta");
-    var heroGone = false;
-    var formsVisible = 0;
+    var ticking = false;
     function update() {
-      var show = heroGone && formsVisible === 0;
+      ticking = false;
+      var vh = window.innerHeight || doc.documentElement.clientHeight;
+      var formGone = heroForm.getBoundingClientRect().bottom < 0;
+      var blocked = blockers.some(function (el) {
+        var r = el.getBoundingClientRect();
+        return r.top < vh - 8 && r.bottom > 0;
+      });
+      var show = mq.matches && formGone && !blocked;
       bar.classList.toggle("is-visible", show);
       bar.setAttribute("aria-hidden", show ? "false" : "true");
       $$("a, button", bar).forEach(function (el) { el.tabIndex = show ? 0 : -1; });
     }
-    new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { heroGone = !en.isIntersecting && en.boundingClientRect.top < 0; });
-      update();
-    }, { threshold: 0 }).observe(hero);
-    // hide the bar while another sign-up form/closing CTA is on screen
-    var seen = new Map();
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { seen.set(en.target, en.isIntersecting); });
-      formsVisible = 0;
-      seen.forEach(function (v) { if (v) formsVisible++; });
-      update();
-    }, { threshold: 0.2 });
-    $$("[data-hide-sticky]").forEach(function (el) { io.observe(el); });
+    function onScroll() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
     update();
   })();
 
@@ -347,18 +350,23 @@
     dlg.addEventListener("click", function (e) { if (e.target === dlg && dlg.close) dlg.close(); });
   });
 
-  /* ---------- Gentle reveal on scroll (skipped for reduced motion) ---------- */
-  var reveals = $$(".reveal");
-  if (reveals.length) {
-    if (reduceMotion || !("IntersectionObserver" in window)) {
-      reveals.forEach(function (el) { el.classList.add("is-in"); });
-    } else {
-      var rio = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (en.isIntersecting) { en.target.classList.add("is-in"); rio.unobserve(en.target); }
-        });
-      }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
-      reveals.forEach(function (el) { rio.observe(el); });
-    }
-  }
+  /* No scroll-reveal: all content is visible from first paint (see site.css). */
+
+  /* ---------- Accordion ("But what if…") ----------
+     Static HTML ships every answer open with aria-expanded="true", so the
+     content is readable with JS off. With JS, answers collapse and each
+     button toggles aria-expanded + hidden. */
+  $$("[data-accordion]").forEach(function (acc) {
+    $$(".acc-btn", acc).forEach(function (btn) {
+      var panel = doc.getElementById(btn.getAttribute("aria-controls"));
+      if (!panel) return;
+      function set(open) {
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        panel.hidden = !open;
+        btn.closest(".acc-item").classList.toggle("is-open", open);
+      }
+      set(false);
+      btn.addEventListener("click", function () { set(btn.getAttribute("aria-expanded") !== "true"); });
+    });
+  });
 })();
