@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title">
+  <title id="title">An open hymnal with a ribbon of music notes rising from its pages</title>
+  <rect width="600" height="400" fill="#E8ECDD"/>
+  <circle cx="470" cy="90" r="70" fill="#F2B441" opacity=".35"/>
+  <!-- flowing staff -->
+  <g fill="none" stroke="#4B5D3A" stroke-opacity=".35" stroke-width="2">
+    <path d="M40 160 C 160 80, 300 220, 560 110"/>
+    <path d="M40 172 C 160 92, 300 232, 560 122"/>
+    <path d="M40 184 C 160 104, 300 244, 560 134"/>
+    <path d="M40 196 C 160 116, 300 256, 560 146"/>
+    <path d="M40 208 C 160 128, 300 268, 560 158"/>
+  </g>
+  <g fill="#4B5D3A">
+    <ellipse cx="120" cy="150" rx="11" ry="8" transform="rotate(-20 120 150)"/><rect x="129" y="104" width="3.5" height="46"/>
+    <ellipse cx="210" cy="156" rx="11" ry="8" transform="rotate(-20 210 156)"/><rect x="219" y="110" width="3.5" height="46"/>
+    <ellipse cx="250" cy="172" rx="11" ry="8" transform="rotate(-20 250 172)"/><rect x="259" y="126" width="3.5" height="46"/>
+    <path d="M221 110 L 262 126 L 262 134 L 221 118Z"/>
+    <ellipse cx="380" cy="170" rx="11" ry="8" transform="rotate(-20 380 170)"/><rect x="389" y="124" width="3.5" height="46"/>
+    <ellipse cx="470" cy="134" rx="11" ry="8" transform="rotate(-20 470 134)" fill="#D08A2E"/><rect x="479" y="88" width="3.5" height="46" fill="#D08A2E"/>
+  </g>
+  <!-- hymnal -->
+  <g transform="translate(0 6)">
+    <path d="M300 372 C 250 350, 170 346, 110 356 L 110 254 C 170 244, 250 248, 300 270 Z" fill="#4B5D3A"/>
+    <path d="M300 372 C 350 350, 430 346, 490 356 L 490 254 C 430 244, 350 248, 300 270 Z" fill="#3E4E30"/>
+    <path d="M300 362 C 252 342, 176 338, 120 346 L 120 248 C 176 238, 252 242, 300 262 Z" fill="#FFFDF8"/>
+    <path d="M300 362 C 348 342, 424 338, 480 346 L 480 248 C 424 238, 348 242, 300 262 Z" fill="#FBF6EC"/>
+    <g fill="none" stroke="#D9CFBC" stroke-width="2">
+      <path d="M140 270 C 190 262, 250 266, 286 280 M140 282 C 190 274, 250 278, 286 292 M140 294 C 190 286, 250 290, 286 304"/>
+      <path d="M140 316 C 190 308, 250 312, 286 326 M140 328 C 190 320, 250 324, 286 338"/>
+      <path d="M314 280 C 350 266, 410 262, 460 270 M314 292 C 350 278, 410 274, 460 282 M314 304 C 350 290, 410 286, 460 294"/>
+      <path d="M314 326 C 350 312, 410 308, 460 316 M314 338 C 350 324, 410 320, 460 328"/>
+    </g>
+  </g>
+</svg>

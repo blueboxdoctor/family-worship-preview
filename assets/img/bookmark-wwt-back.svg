@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 600" width="200" height="600" role="img" aria-labelledby="title">
+  <title id="title">We Worship Together bookmark, back: Prepare. Participate. Remember. Free sermon notes for kids, ages 2 to 18. QR code placeholder. worshipasafamily.com</title>
+  <rect width="200" height="600" rx="12" fill="#FFFDF8" stroke="#E4DCCB" stroke-width="2"/>
+  <circle cx="100" cy="36" r="9" fill="#F7F2E9" stroke="#E4DCCB" stroke-width="2"/>
+  <g font-family="Fraunces, Georgia, serif" font-size="27" font-weight="700" fill="#1F2A2E" text-anchor="middle">
+    <text x="100" y="110">Prepare.</text>
+    <text x="100" y="150">Participate.</text>
+    <text x="100" y="190">Remember.</text>
+  </g>
+  <g fill="#9CC3D5"><circle cx="70" cy="222" r="5"/><circle cx="100" cy="222" r="5"/><circle cx="130" cy="222" r="5"/></g>
+  <g font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1F2A2E" text-anchor="middle">
+    <text x="100" y="270">Free sermon notes</text>
+    <text x="100" y="290">for kids,</text>
+    <text x="100" y="310">ages 2–18.</text>
+  </g>
+  <g transform="translate(50 360)">
+    <rect width="100" height="100" rx="8" fill="#E3EFF4" stroke="#1F2A2E" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="12" y="12" width="22" height="22" fill="none" stroke="#1F2A2E" stroke-width="4"/>
+    <rect x="66" y="12" width="22" height="22" fill="none" stroke="#1F2A2E" stroke-width="4"/>
+    <rect x="12" y="66" width="22" height="22" fill="none" stroke="#1F2A2E" stroke-width="4"/>
+    <text x="50" y="55" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#4A5559">QR</text>
+  </g>
+  <text x="100" y="492" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#4A5559">QR PLACEHOLDER</text>
+  <text x="100" y="560" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1F2A2E">worshipasafamily.com</text>
+</svg>

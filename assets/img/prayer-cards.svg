@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title">
+  <title id="title">A fanned stack of printable family prayer cards on a linen background, held to the fridge with a magnet</title>
+  <defs>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1F2A2E" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="640" height="440" fill="#FCEFD2"/>
+  <circle cx="540" cy="70" r="120" fill="#F7E2B0"/>
+  <circle cx="90" cy="400" r="140" fill="#F9E8BF"/>
+  <g filter="url(#sh)">
+    <g transform="rotate(-12 230 250)">
+      <rect x="130" y="110" width="200" height="270" rx="14" fill="#FFFDF8"/>
+      <rect x="130" y="110" width="200" height="10" rx="5" fill="#9CC3D5"/>
+      <rect x="152" y="148" width="120" height="12" rx="4" fill="#1F2A2E" opacity=".8"/>
+      <g fill="#D9CFBC"><rect x="152" y="178" width="156" height="7" rx="3"/><rect x="152" y="194" width="146" height="7" rx="3"/><rect x="152" y="210" width="152" height="7" rx="3"/><rect x="152" y="226" width="120" height="7" rx="3"/><rect x="152" y="242" width="140" height="7" rx="3"/></g>
+      <rect x="152" y="340" width="60" height="8" rx="3" fill="#4B5D3A"/>
+    </g>
+    <g transform="rotate(10 410 250)">
+      <rect x="310" y="110" width="200" height="270" rx="14" fill="#FFFDF8"/>
+      <rect x="310" y="110" width="200" height="10" rx="5" fill="#4B5D3A"/>
+      <rect x="332" y="148" width="130" height="12" rx="4" fill="#1F2A2E" opacity=".8"/>
+      <g fill="#D9CFBC"><rect x="332" y="178" width="156" height="7" rx="3"/><rect x="332" y="194" width="140" height="7" rx="3"/><rect x="332" y="210" width="150" height="7" rx="3"/><rect x="332" y="226" width="110" height="7" rx="3"/></g>
+      <rect x="332" y="340" width="60" height="8" rx="3" fill="#4B5D3A"/>
+    </g>
+    <g>
+      <rect x="220" y="80" width="210" height="290" rx="14" fill="#FFFDF8"/>
+      <rect x="220" y="80" width="210" height="10" rx="5" fill="#F2B441"/>
+      <text x="244" y="132" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="700" fill="#1F2A2E">A morning prayer</text>
+      <text x="244" y="156" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="700" fill="#1F2A2E">for our family</text>
+      <g fill="#D9CFBC"><rect x="244" y="180" width="160" height="7" rx="3"/><rect x="244" y="196" width="150" height="7" rx="3"/><rect x="244" y="212" width="158" height="7" rx="3"/><rect x="244" y="228" width="130" height="7" rx="3"/><rect x="244" y="244" width="152" height="7" rx="3"/><rect x="244" y="260" width="96" height="7" rx="3"/></g>
+      <text x="244" y="344" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#4B5D3A">PSALM 5:3</text>
+      <path d="M392 318 c 10 -20 24 -24 26 -8 c -14 2 -20 6 -26 8z" fill="#8AA070"/>
+      <path d="M392 318 c -6 -22 2 -34 14 -26 c -8 8 -12 16 -14 26z" fill="#4B5D3A"/>
+    </g>
+  </g>
+  <circle cx="325" cy="86" r="16" fill="#4B5D3A"/>
+  <circle cx="320" cy="81" r="5" fill="#FFFDF8" opacity=".5"/>
+</svg>

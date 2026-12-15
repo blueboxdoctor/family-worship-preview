@@ -1,0 +1,4 @@
+# X-Robots-Tag for hosts that support a _headers file (e.g. Cloudflare Pages, Netlify).
+# GitHub Pages ignores this file; there the <meta name="robots"> tag on every page does the job.
+/*
+  X-Robots-Tag: noindex, nofollow

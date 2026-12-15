@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title">
+  <title id="title">A grandparent's hand and a grandchild's small hand holding a prayer card together</title>
+  <rect width="600" height="420" fill="#E3EFF4"/>
+  <circle cx="110" cy="90" r="120" fill="#D2E5ED"/>
+  <!-- card -->
+  <g transform="rotate(-6 300 200)">
+    <rect x="190" y="70" width="220" height="280" rx="14" fill="#FFFDF8"/>
+    <rect x="190" y="70" width="220" height="10" rx="5" fill="#4B5D3A"/>
+    <text x="214" y="122" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="700" fill="#1F2A2E">A prayer for my</text>
+    <text x="214" y="145" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="700" fill="#1F2A2E">grandchildren</text>
+    <g fill="#D9CFBC"><rect x="214" y="168" width="168" height="7" rx="3"/><rect x="214" y="184" width="150" height="7" rx="3"/><rect x="214" y="200" width="160" height="7" rx="3"/><rect x="214" y="216" width="130" height="7" rx="3"/><rect x="214" y="232" width="150" height="7" rx="3"/></g>
+    <text x="214" y="320" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#4B5D3A">PSALM 103:17</text>
+  </g>
+  <!-- grandparent hand (left), olive cardigan -->
+  <rect x="-60" y="250" width="250" height="110" rx="55" fill="#6E8257" transform="rotate(-14 65 305)"/>
+  <path d="M170 236 c 20 -8 44 -4 56 10 c 8 10 6 26 -4 34 l -40 28 c -16 10 -38 6 -48 -10 c -10 -16 -2 -38 14 -48z" fill="#EBC3A0"/>
+  <path d="M206 244 c 10 -4 22 -2 26 6" stroke="#D6A887" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="214" y="226" width="16" height="40" rx="8" fill="#EBC3A0" transform="rotate(30 222 246)"/>
+  <!-- grandchild hand (right), honey sleeve -->
+  <rect x="440" y="280" width="220" height="70" rx="35" fill="#F2B441" transform="rotate(12 550 315)"/>
+  <path d="M430 270 c -16 -4 -30 6 -32 20 c -2 14 8 26 22 28 l 26 2 c 12 0 20 -10 18 -22 c -2 -16 -16 -26 -34 -28z" fill="#8D5A3C"/>
+  <rect x="392" y="262" width="12" height="28" rx="6" fill="#8D5A3C" transform="rotate(-40 398 276)"/>
+</svg>

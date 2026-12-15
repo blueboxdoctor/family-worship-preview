@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 600" width="200" height="600" role="img" aria-labelledby="title">
+  <title id="title">Read. Sing. Pray. bookmark, back: Start tonight. 1. Read a short Bible passage. 2. Sing a song together. 3. Pray as a family. Get the free 12-night challenge. QR code placeholder. restorefamilyworship.com</title>
+  <rect width="200" height="600" rx="12" fill="#FFFDF8" stroke="#E4DCCB" stroke-width="2"/>
+  <circle cx="100" cy="36" r="9" fill="#F7F2E9" stroke="#E4DCCB" stroke-width="2"/>
+  <text x="100" y="96" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="26" font-weight="700" fill="#1F2A2E">Start tonight.</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#1F2A2E">
+    <circle cx="34" cy="140" r="13" fill="#4B5D3A"/><text x="34" y="145" text-anchor="middle" fill="#FFFDF8" font-weight="700">1</text>
+    <text x="56" y="136">Read a short</text><text x="56" y="152">Bible passage.</text>
+    <circle cx="34" cy="196" r="13" fill="#4B5D3A"/><text x="34" y="201" text-anchor="middle" fill="#FFFDF8" font-weight="700">2</text>
+    <text x="56" y="192">Sing a song</text><text x="56" y="208">together.</text>
+    <circle cx="34" cy="252" r="13" fill="#4B5D3A"/><text x="34" y="257" text-anchor="middle" fill="#FFFDF8" font-weight="700">3</text>
+    <text x="56" y="248">Pray as</text><text x="56" y="264">a family.</text>
+  </g>
+  <path d="M40 298 H160" stroke="#E4DCCB" stroke-width="2"/>
+  <g font-family="Fraunces, Georgia, serif" font-size="15" font-weight="700" fill="#4B5D3A" text-anchor="middle">
+    <text x="100" y="330">Get the free</text><text x="100" y="350">12-night challenge.</text>
+  </g>
+  <!-- QR placeholder -->
+  <g transform="translate(50 376)">
+    <rect width="100" height="100" rx="8" fill="#F7F2E9" stroke="#1F2A2E" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="12" y="12" width="22" height="22" fill="none" stroke="#1F2A2E" stroke-width="4"/>
+    <rect x="66" y="12" width="22" height="22" fill="none" stroke="#1F2A2E" stroke-width="4"/>
+    <rect x="12" y="66" width="22" height="22" fill="none" stroke="#1F2A2E" stroke-width="4"/>
+    <text x="50" y="55" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#4A5559">QR</text>
+  </g>
+  <text x="100" y="508" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#4A5559">QR PLACEHOLDER</text>
+  <text x="100" y="560" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1F2A2E">restorefamilyworship.com</text>
+</svg>

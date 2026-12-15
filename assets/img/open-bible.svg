@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-labelledby="title">
+  <title id="title">An open Bible with a ribbon marker</title>
+  <path d="M120 148 C 90 132, 46 128, 10 134 L 10 30 C 46 24, 90 28, 120 44 Z" fill="#4B5D3A"/>
+  <path d="M120 148 C 150 132, 194 128, 230 134 L 230 30 C 194 24, 150 28, 120 44 Z" fill="#3E4E30"/>
+  <path d="M120 138 C 92 124, 50 120, 20 124 L 20 22 C 50 18, 92 22, 120 36 Z" fill="#FFFDF8"/>
+  <path d="M120 138 C 148 124, 190 120, 220 124 L 220 22 C 190 18, 148 22, 120 36 Z" fill="#FBF6EC"/>
+  <g fill="none" stroke="#D9CFBC" stroke-width="3" stroke-linecap="round">
+    <path d="M36 44 C 60 40, 86 44, 106 52 M36 58 C 60 54, 86 58, 106 66 M36 72 C 60 68, 86 72, 106 80 M36 86 C 60 82, 86 86, 106 94 M36 100 C 56 97, 74 99, 90 104"/>
+    <path d="M134 52 C 154 44, 180 40, 204 44 M134 66 C 154 58, 180 54, 204 58 M134 80 C 154 72, 180 68, 204 72 M134 94 C 154 86, 180 82, 204 86"/>
+  </g>
+  <path d="M126 130 V 160 L 133 153 L 140 160 V 128" fill="#F2B441"/>
+</svg>
