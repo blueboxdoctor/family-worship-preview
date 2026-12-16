@@ -1,0 +1,349 @@
+/* ==========================================================================
+   A Faith They See — /social/ team review page (Facebook post drafts)
+   Page-specific styles only; everything else comes from ../assets/css/site.css.
+   The .fb* block imitates Facebook's light feed UI (system font, #F0F2F5 feed,
+   white 8px cards). Everything outside the mockup uses the site's own system.
+   ========================================================================== */
+
+/* ---------- Page head ---------- */
+.social-head { padding-bottom: clamp(28px, 4vw, 44px); }
+.social-head .lead { margin-bottom: 12px; }
+.social-howto { font-size: 15.5px; color: var(--ink-soft); margin: 0 0 22px; max-width: var(--measure); }
+.social-toc .email-toc { counter-reset: none; }
+.social-toc .email-toc a { font-size: 15px; display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 7px; }
+.social-toc .email-toc a b {
+  display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--teal); color: #fff; font-size: 12.5px; font-weight: 800;
+}
+.social-toc .email-toc a:focus-visible { outline-offset: 2px; border-radius: 999px; }
+
+/* Layout-shift guard: the head and jump list must occupy the same space with
+   fallback fonts as with Nunito Sans / Fraunces, so section#post-1 never moves
+   when the web fonts swap in (display=swap). Row counts are fixed per
+   breakpoint instead of depending on how wide the text happens to render. */
+.social-toc .email-toc a { white-space: nowrap; }
+@media (max-width: 599.98px) {            /* phones: one pill per line */
+  .social-toc .email-toc { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .social-toc .email-toc a { font-size: 14px; padding: 5px 12px 5px 5px; }
+}
+@media (min-width: 600px) and (max-width: 959.98px) {   /* tablets: 2 columns x 5 rows */
+  .social-toc .email-toc { display: grid; grid-template-columns: repeat(2, max-content); justify-items: start; }
+}
+@media (max-width: 959.98px) {            /* how-to: one sentence per line */
+  .social-howto span { display: block; }
+}
+@media (min-width: 960px) {
+  .social-head h1, .social-howto { white-space: nowrap; }
+  .social-howto { max-width: none; }
+  /* Forced row breaks: zero-height full-width flex items placed with `order`.
+     row-gap moves onto the items so the breaker lines add no extra space. */
+  .social-toc .email-toc { row-gap: 0; margin: -4px 0; }
+  .social-toc .email-toc li { margin: 4px 0; }
+  .social-toc .email-toc::before, .social-toc .email-toc::after { content: ""; flex-basis: 100%; height: 0; }
+}
+@media (min-width: 960px) and (max-width: 1199.98px) {  /* 4 | 4 | 2 */
+  .social-toc .email-toc::before { order: 1; }
+  .social-toc .email-toc li:nth-child(n+5) { order: 2; }
+  .social-toc .email-toc::after { order: 3; }
+  .social-toc .email-toc li:nth-child(n+9) { order: 4; }
+}
+@media (min-width: 1200px) {              /* 5 | 5 */
+  .social-toc .email-toc::before { order: 1; }
+  .social-toc .email-toc li:nth-child(n+6) { order: 2; }
+  .social-toc .email-toc::after { display: none; }
+  .social-toc .email-toc a { gap: 6px; padding-right: 12px; }
+}
+
+/* ---------- Post sections ---------- */
+.post-sec { padding: clamp(44px, 6.5vw, 84px) 0; position: relative; scroll-margin-top: 70px; }
+@media (max-width: 560px) { .post-sec { scroll-margin-top: 0; } }
+.post-head { display: flex; align-items: center; gap: clamp(14px, 2vw, 20px); margin-bottom: clamp(22px, 3vw, 34px); }
+.post-head h2 { margin: 0; }
+.post-head__eyebrow {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 6px;
+  font-weight: 800; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--teal);
+}
+.post-num {
+  flex: none; display: grid; place-items: center;
+  width: clamp(52px, 7vw, 68px); height: clamp(52px, 7vw, 68px); border-radius: 50%;
+  font-family: var(--font-head); font-variation-settings: "SOFT" 100; font-weight: 600;
+  font-size: clamp(26px, 3.6vw, 34px); line-height: 1; color: #fff;
+  box-shadow: 0 0 0 4px var(--paper), 0 6px 16px rgba(74, 44, 20, .16);
+}
+.post-num--teal { background: var(--teal); }
+.post-num--gold { background: var(--gold); color: var(--ink); }
+.post-num--lav { background: var(--lav-ink); }
+.post-num--terra { background: var(--terra-btn); }
+.post-num--olive { background: var(--olive); }
+
+.post-grid { display: grid; gap: clamp(24px, 4vw, 56px); align-items: start; }
+@media (min-width: 1000px) { .post-grid { grid-template-columns: minmax(0, 532px) minmax(0, 1fr); } }
+
+/* ---------- Review notes ---------- */
+.review {
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: clamp(20px, 3vw, 32px); min-width: 0;
+}
+.review__tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  padding-bottom: 18px; margin-bottom: 4px; border-bottom: 1px solid var(--line);
+}
+.copy-btn svg { width: 18px; height: 18px; flex: none; }
+.copy-btn.is-copied { background: var(--olive); }
+.review__count { font-size: 14px; color: var(--ink-soft); }
+.copy-status { font-size: 14.5px; font-weight: 700; color: var(--teal); }
+.copy-status:empty { display: none; }
+.copy-status.is-error { color: var(--error); }
+
+.review__dl { margin: 0; }
+.review__row { display: grid; gap: 2px 18px; padding: 14px 0; border-bottom: 1px dashed var(--line); }
+@media (min-width: 640px) { .review__row { grid-template-columns: 132px minmax(0, 1fr); } }
+.review__row dt {
+  font-weight: 800; font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft);
+  padding-top: 3px;
+}
+.review__row dd { margin: 0; font-size: 16px; line-height: 1.55; min-width: 0; }
+.review__row dd p { margin: 0; }
+.review__hook {
+  font-family: var(--font-head); font-variation-settings: "SOFT" 100; font-weight: 600;
+  font-size: 19px; line-height: 1.3; color: var(--ink);
+}
+.review__link { overflow-wrap: anywhere; font-size: 15px; }
+.review code, .shot code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em;
+  background: var(--gold-tint); color: var(--ink); border-radius: 6px; padding: 1px 6px;
+  overflow-wrap: anywhere;
+}
+.file-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.card-list { margin: 0; padding-left: 1.3em; display: grid; gap: 8px; }
+.card-list li { padding-left: 2px; }
+.card-list li::marker { font-weight: 800; color: var(--ink-soft); }
+.card-list span { display: block; margin-top: 2px; }
+
+.review__h { font-size: 20px; margin: 24px 0 8px; }
+.review__p { font-size: 16px; line-height: 1.6; margin: 0 0 10px; }
+.review__note { color: var(--ink-soft); }
+.alt-hooks { list-style: none; counter-reset: alt 1; margin: 0; padding: 0; display: grid; gap: 8px; }
+.alt-hooks li {
+  counter-increment: alt; position: relative;
+  background: var(--cream); border: 1px dashed var(--line-strong); border-radius: var(--radius-sm);
+  padding: 11px 14px 11px 50px; font-size: 16px; line-height: 1.45;
+}
+.alt-hooks li::before {
+  content: counter(alt, upper-alpha); position: absolute; left: 12px; top: 10px;
+  width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--paper-art); color: var(--gold-ink); font-weight: 800; font-size: 13px;
+}
+
+/* Reel shot list */
+.shots { list-style: none; margin: 12px 0 14px; padding: 0; display: grid; gap: 10px; }
+.shot {
+  display: grid; gap: 8px 14px; background: var(--cream); border: 1px solid var(--line);
+  border-radius: var(--radius-sm); padding: 14px 16px;
+}
+@media (min-width: 640px) { .shot { grid-template-columns: 92px minmax(0, 1fr); } }
+.shot__time {
+  align-self: start; justify-self: start;
+  font-weight: 800; font-size: 13px; letter-spacing: .04em; font-variant-numeric: tabular-nums;
+  background: var(--night); color: #fff; border-radius: 999px; padding: 4px 10px; white-space: nowrap;
+}
+.shot__body { margin: 0; display: grid; gap: 6px; }
+.shot__row { display: grid; gap: 0; }
+.shot__row dt { font-weight: 800; font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+.shot__row dd { margin: 0; font-size: 15.5px; line-height: 1.5; }
+.shot__row--on-screen dd {
+  font-family: var(--font-head); font-variation-settings: "SOFT" 100; font-weight: 600; font-size: 17px; color: var(--teal-deep);
+}
+
+/* ==========================================================================
+   Facebook mockup
+   ========================================================================== */
+.fb-feed {
+  background: #F0F2F5; border-radius: var(--radius); padding: clamp(10px, 2.2vw, 16px);
+  min-width: 0; border: 1px solid #E4E6EB;
+}
+.fb {
+  --fb-text: #050505; --fb-muted: #65676B; --fb-line: #CED0D4; --fb-link: #0064D1;
+  background: #fff; border-radius: 8px; box-shadow: 0 1px 2px rgba(0, 0, 0, .2);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px; line-height: 1.3333; color: var(--fb-text);
+  overflow: hidden; -webkit-font-smoothing: antialiased; text-rendering: auto;
+}
+.fb :focus-visible { outline: 2px solid var(--fb-link); outline-offset: 2px; border-radius: 4px; }
+.fb a { color: var(--fb-link); text-decoration: none; }
+.fb a:hover { text-decoration: underline; }
+
+.fb__head { display: flex; align-items: center; gap: 8px; padding: 12px 16px 0; }
+.fb__avatar { width: 40px; height: 40px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06); }
+.fb__avatar--sm { width: 32px; height: 32px; }
+.fb__who { display: grid; line-height: 1.25; min-width: 0; flex: 1; }
+.fb__name { font-weight: 600; font-size: 15px; color: var(--fb-text); }
+.fb__meta { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--fb-muted); }
+.fb__globe { width: 12px; height: 12px; display: inline-block; }
+.fb__dots { color: var(--fb-muted); width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; margin-right: -8px; }
+
+.fb__text {
+  padding: 12px 16px 14px; white-space: pre-wrap; overflow-wrap: anywhere;
+  font-size: 15px; line-height: 1.3333;
+}
+.fb__more {
+  appearance: none; -webkit-appearance: none; background: none; border: 0; padding: 0; margin: 0;
+  font: inherit; font-weight: 600; color: var(--fb-text); cursor: pointer; white-space: normal;
+}
+.fb__more:hover { text-decoration: underline; }
+.fb__more[hidden], .fb__ell[hidden] { display: none; }
+.fb__more[aria-expanded="true"] { display: block; margin-top: 6px; }
+.fb__more[aria-expanded="true"][hidden] { display: none; }
+
+/* Media */
+.fb__media { margin: 0; position: relative; background: #E4E6EB; container-type: inline-size; overflow: hidden; }
+.fb__media picture, .fb__media img { width: 100%; height: 100%; }
+.fb__media img { object-fit: cover; }
+
+/* Overlay label in the painted style: cream paper, Fraunces, a gold ribbon rule */
+.ov {
+  position: absolute; z-index: 1; display: flex;
+  transform: translateX(var(--ov-tx, 0)) rotate(var(--ov-rot, -.8deg));
+}
+.ov__label {
+  display: block; position: relative;
+  background: rgba(255, 251, 244, .94); color: var(--ink);
+  font-family: var(--font-head); font-variation-settings: "SOFT" 100; font-weight: 600;
+  font-size: clamp(13px, var(--ov-fs, 4.3cqw), 26px); line-height: 1.12; letter-spacing: -.01em; text-wrap: balance;
+  padding: .5em .7em .58em; border-radius: 6px 10px 7px 9px;
+  box-shadow: 0 1px 2px rgba(74, 44, 20, .18), 0 6px 16px rgba(43, 32, 25, .22);
+}
+.ov__label::after {
+  content: ""; position: absolute; left: .7em; width: 2.2em; bottom: .3em; height: 3px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--teal), var(--gold) 55%, var(--lav));
+}
+.ov__label em { font-style: italic; font-weight: 500; color: var(--terra); white-space: nowrap; }
+.ov__label cite {
+  display: block; margin-top: .35em; font-family: var(--font-body); font-style: normal; font-weight: 800;
+  font-size: .58em; letter-spacing: .12em; text-transform: uppercase; color: var(--teal);
+}
+.ov[style*="right"] .ov__label { width: 100%; text-align: center; }
+.ov[style*="right"] .ov__label::after { left: 50%; transform: translateX(-50%); }
+
+/* Reactions + actions */
+.fb__stats { display: flex; align-items: center; min-height: 40px; padding: 10px 16px; }
+.fb__reacts { display: inline-flex; }
+.fb__react { width: 18px; height: 18px; border-radius: 50%; box-shadow: 0 0 0 2px #fff; display: block; }
+.fb__react + .fb__react { margin-left: -2px; }
+.fb__react svg { width: 18px; height: 18px; }
+.fb__actions {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+  margin: 0 12px; padding: 4px 0; border-top: 1px solid var(--fb-line);
+}
+.fb__action {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 36px; border-radius: 4px; color: var(--fb-muted); font-weight: 600; font-size: 15px;
+}
+.fb__action svg { width: 20px; height: 20px; }
+.fb__actions + * { margin-top: 0; }
+.fb > .fb__actions:last-child { margin-bottom: 4px; }
+
+/* Planned first comment (question post) */
+.fb__comment { display: flex; gap: 6px; padding: 8px 16px 14px; border-top: 1px solid var(--fb-line); margin: 0 0 0; }
+.fb__comment > div { min-width: 0; }
+.fb__bubble { background: #F0F2F5; border-radius: 18px; padding: 8px 12px; display: grid; gap: 1px; }
+.fb__cname { font-weight: 600; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.fb__author { font-weight: 600; font-size: 12px; color: var(--fb-muted); background: #E4E6EB; border-radius: 4px; padding: 0 5px; }
+.fb__ctext { font-size: 15px; overflow-wrap: anywhere; }
+.fb__cmeta { display: block; font-size: 12px; font-weight: 600; color: var(--fb-muted); padding: 3px 12px 0; }
+
+/* Carousel */
+.fb-carousel { position: relative; padding-bottom: 2px; }
+.fb-carousel__strip {
+  list-style: none; margin: 0; padding: 0 16px 6px; display: flex; gap: 8px;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 16px;
+  scrollbar-width: thin; scrollbar-color: #BCC0C4 transparent;
+}
+.fb-carousel__strip:focus-visible { outline-offset: -3px; border-radius: 8px; }
+.fb-card {
+  flex: 0 0 78%; scroll-snap-align: start; position: relative; aspect-ratio: 1;
+  border-radius: 8px; overflow: hidden; border: 1px solid #DADDE1; background: #E4E6EB;
+  container-type: inline-size;
+}
+.fb-card picture, .fb-card img { width: 100%; height: 100%; }
+.fb-card img { object-fit: cover; }
+.fb-card__count {
+  position: absolute; top: 10px; right: 10px; z-index: 1;
+  background: rgba(0, 0, 0, .62); color: #fff; border-radius: 999px; padding: 2px 9px;
+  font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.fb-card__ov { position: absolute; left: 6%; right: 6%; bottom: 6%; display: flex; justify-content: center; }
+.fb-card__ov span {
+  display: block; text-align: center; text-wrap: balance;
+  background: rgba(255, 251, 244, .95); color: var(--ink);
+  font-family: var(--font-head); font-variation-settings: "SOFT" 100; font-weight: 600;
+  font-size: clamp(14px, 6.4cqw, 24px); line-height: 1.15; letter-spacing: -.01em;
+  padding: .55em .8em .7em; border-radius: 7px 11px 8px 10px; position: relative;
+  box-shadow: 0 1px 2px rgba(74, 44, 20, .18), 0 6px 16px rgba(43, 32, 25, .24);
+}
+.fb-card__ov span::after {
+  content: ""; position: absolute; left: 50%; transform: translateX(-50%); bottom: .32em;
+  width: 2.2em; height: 3px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--teal), var(--gold) 55%, var(--lav));
+}
+.fb-carousel__btn {
+  position: absolute; top: calc(50% - 22px); z-index: 2;
+  width: 40px; height: 40px; border-radius: 50%; border: 0; display: grid; place-items: center;
+  background: #fff; color: #050505; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .22), 0 0 0 1px rgba(0, 0, 0, .05);
+}
+.fb-carousel__btn:hover { background: #F2F2F2; }
+.fb-carousel__btn:focus-visible { outline: 3px solid var(--fb-link, #0064D1); outline-offset: 2px; }
+.fb-carousel__btn--prev { left: 8px; }
+.fb-carousel__btn--next { right: 8px; }
+.fb-carousel__btn[hidden] { display: none; }
+@media (hover: none) { .fb-carousel__btn { display: none; } }
+
+/* Reel poster: a 9:16 frame on Facebook's black video stage */
+.fb-reel { background: #000; aspect-ratio: 4 / 5; display: flex; justify-content: center; container-type: normal; }
+.fb-reel__frame { position: relative; height: 100%; aspect-ratio: 9 / 16; overflow: hidden; container-type: inline-size; }
+.fb-reel__frame picture, .fb-reel__frame img { width: 100%; height: 100%; }
+.fb-reel__frame::after { /* soft scrim so captions read on any frame */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,.4) 100%);
+}
+.fb-reel__caption {
+  position: absolute; z-index: 2; left: 8%; right: 8%; top: 9%; text-align: center; text-wrap: balance;
+  background: rgba(255, 251, 244, .95); color: var(--ink);
+  font-family: var(--font-head); font-variation-settings: "SOFT" 100; font-weight: 600;
+  font-size: clamp(14px, 8.4cqw, 26px); line-height: 1.14; padding: .45em .6em .55em; border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+}
+.fb-reel__play { position: absolute; z-index: 2; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 64px; height: 64px; }
+.fb-reel__play svg { width: 64px; height: 64px; filter: drop-shadow(0 2px 6px rgba(0,0,0,.35)); }
+.fb-reel__tag {
+  position: absolute; z-index: 2; left: 10px; bottom: 10px;
+  display: inline-flex; align-items: center; gap: 5px;
+  background: rgba(0, 0, 0, .66); color: #fff; border-radius: 6px; padding: 3px 8px;
+  font-size: 12.5px; font-weight: 600;
+}
+.fb-reel__tag svg { width: 14px; height: 14px; }
+
+/* Text-only post */
+.fb--text .fb__text { padding-bottom: 6px; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 420px) {
+  .fb-feed { padding: 8px; border-radius: 16px; }
+  .fb__head { padding: 12px 12px 0; }
+  .fb__text { padding: 10px 12px 12px; }
+  .fb__stats { padding: 8px 12px; }
+  .fb__actions { margin: 0 8px; }
+  .fb__action { gap: 5px; font-size: 14px; }
+  .fb-carousel__strip { padding: 0 12px 6px; scroll-padding: 0 12px; }
+  .fb__comment { padding: 8px 12px 12px; }
+  .alt-hooks li { padding-left: 46px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fb-carousel__strip { scroll-behavior: smooth; }
+}
+@media print {
+  .fb-carousel__btn, .copy-btn, .review__tools { display: none !important; }
+  .post-sec { break-inside: avoid; }
+}
