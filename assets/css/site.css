@@ -1048,3 +1048,75 @@ p, li, figcaption, blockquote { text-wrap: pretty; }
 .page-head h1, .hero h1, .thanks-hero h1 { max-width: 18em; }
 h2 { max-width: 24em; }
 .center h2, .center.measure h2 { margin-left: auto; margin-right: auto; }
+
+/* ---------- Read. Sing. Pray. illustration set (pass 8) ---------- */
+/* Crops: each scene keeps its focal point (faces + the open Bible / hymnal / folded hands) in frame. */
+img[src*="art/rsp-hero-table"] { object-position: 54% 42%; }
+img[src*="art/rsp-sing"] { object-position: 50% 46%; }
+img[src*="art/rsp-pray"] { object-position: 44% 50%; }
+img[src*="art/rsp-grandparent"] { object-position: 50% 44%; }
+img[src*="art/rsp-read-close"] { object-position: 50% 62%; }
+img[src*="art/rsp-film-poster"] { object-position: 50% 60%; }
+img[src*="art/rsp-sticker"] { object-position: 50% 50%; }
+img[src*="art/rsp-bookmark-mock"] { object-position: 50% 30%; }
+.door-card--home .door-card__art { background: #EFE3CC; }
+
+/* Overlay card with a spot illustration (door heroes) */
+.photo-card__note--spot { display: flex; gap: 12px; align-items: center; }
+.photo-card__note--spot .note-spot { width: 60px; height: 60px; flex: none; }
+
+/* Night card: small square illustration in the top corner */
+.night-card__art { margin: 0 0 4px; float: right; width: 96px; margin-left: 14px; position: relative; z-index: 1; }
+.night-card__art img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; box-shadow: var(--shadow); transform: rotate(2deg); border: 4px solid var(--paper); }
+@media (min-width: 600px) { .night-card__art { width: 168px; margin: -8px -6px 8px 20px; } }
+.night-card .night-steps { clear: both; }
+
+/* How it works with spot illustrations */
+.steps--art li { position: relative; padding-top: 18px; }
+.steps--art li::before { position: absolute; top: 18px; left: 18px; width: 34px; height: 34px; font-size: 16px; z-index: 1; }
+.steps--art .step-art { width: 104px; height: 104px; justify-self: center; margin: -4px 0 -6px; }
+.reward-thumbs > img:first-child { width: 40px; }
+.reward-thumbs > img:last-child { width: 112px; }
+.art--frame img[src*="art/rsp-grandparent"] { aspect-ratio: 4 / 3; object-fit: cover; }
+.product--sticker-crop img { object-position: 3% 56%; }
+.pack .pack-art--cover img[src*="art/rsp-grandparent"] { object-position: 50% 38%; }
+.cfl-originals--solo { max-width: 640px; }
+
+/* Style guide: illustration set */
+.art-set-h { margin: 32px 0 14px; font-size: clamp(19px, 3vw, 22px); }
+.art-pair, .art-grid { display: grid; gap: 18px; }
+@media (min-width: 700px) { .art-pair { grid-template-columns: 1fr 1fr; } .art-grid { grid-template-columns: repeat(3, 1fr); } }
+.art-grid--spots { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 700px) { .art-grid--spots { grid-template-columns: repeat(4, 1fr); } }
+.art-tile { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px; box-shadow: var(--shadow); }
+.art-tile picture { display: block; }
+.art-tile img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--linen); border-radius: 12px; display: block; }
+.art-tile--tall img { object-fit: contain; }
+.art-tile--spot img { object-fit: contain; aspect-ratio: 1; background: var(--linen); }
+.art-tile figcaption { font-size: 14px; color: var(--ink-soft); padding: 10px 4px 2px; line-height: 1.4; }
+.art-tile figcaption b { display: block; color: var(--ink); font-size: 14.5px; }
+.kit-grid .kit-list { grid-template-columns: 1fr; }
+.partner-contact { margin: 24px 0 0; font-size: 17px; }
+.micro--contact { margin-top: -2px; }
+.hub-collage--pair { padding-bottom: 20%; }
+.privacy-note { margin-top: 24px; max-width: var(--measure); display: block; }
+.privacy-note p { margin: 0; }
+.privacy address { font-style: normal; font-size: 18px; line-height: 1.6; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; }
+.privacy-updated { margin-top: 2em; font-size: 15px !important; color: var(--ink-soft); }
+.email-card__hero { margin: 0; aspect-ratio: 2 / 1; overflow: hidden; border-bottom: 1px solid var(--line); }
+.email-card__hero picture { display: block; height: 100%; }
+.email-card__hero img { width: 100%; height: 100%; object-fit: cover; }
+/* RSP film poster: the family fills the lower half, so the play badge sits on the quiet lamp-lit wall */
+.video--rsp-poster button .play-badge { position: absolute; left: 56%; top: 33%; transform: translate(-50%, -50%); white-space: nowrap; }
+.video--rsp-poster button:hover .play-badge { transform: translate(-50%, -50%) scale(1.04); }
+@media (max-width: 599px) {
+  .video--rsp-poster button .play-badge { top: 25%; padding: 6px 16px 6px 6px; font-size: 14.5px; gap: 8px; }
+  .video--rsp-poster .play-badge i { width: 34px; height: 34px; }
+  .video--rsp-poster .play-badge svg { width: 13px; height: 13px; }
+}
+@media (max-width: 759px) {
+  .steps--art li { grid-template-columns: 76px 1fr; padding: 12px 16px 12px 12px; }
+  .steps--art li::before { top: 8px; left: 8px; width: 26px; height: 26px; font-size: 13px; }
+  .steps--art .step-art { width: 76px; height: 76px; margin: 0; }
+}
+.art-tile img[src] { object-position: 50% 50%; }

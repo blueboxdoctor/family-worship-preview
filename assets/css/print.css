@@ -237,6 +237,7 @@
 .bm .mid { font-family: var(--font-head); font-weight: 650; font-size: 17pt; line-height: 1.12; margin: 10pt 0 0; letter-spacing: -.01em; }
 .bm .sub { font-size: 8.5pt; line-height: 1.4; margin-top: 10pt; font-weight: 500; }
 .bm .bm-art { width: 1.45in; margin: auto 0; display: block; }
+.bm .bm-art--spot { width: 1.3in; height: 1.3in; }
 .bm .foot { margin-top: 12pt; font-family: var(--font-head); font-size: 9.5pt; font-weight: 650; }
 .bm .foot small { display: block; font-family: var(--font-body); font-size: 6pt; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; opacity: .85; margin-top: 2pt; }
 .bm .steps-bm { list-style: none; padding: 0; margin: 10pt 0 0; display: grid; gap: 7pt; text-align: left; width: 100%; }
