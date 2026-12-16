@@ -6,11 +6,11 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <title>Design system and alternates · A Faith They See</title>
   <meta name="description" content="The A Faith They See design system: palette, type, buttons, forms, the Night card, share panel, accordion, journey strip, taglines and tagline alternates.">
-  <meta name="theme-color" content="#F7F2E9">
+  <meta name="theme-color" content="#FCF4E6">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="../assets/css/site.css">
   <script src="../assets/js/site.js" defer></script>
 </head>
@@ -21,7 +21,7 @@
   <header class="site-header">
     <div class="container">
       <a class="logo" href="../" aria-label="A Faith They See, Church &amp; Family Life: home">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#4B5D3A"/><circle cx="32" cy="20" r="6" fill="#F2B441"/><path d="M32 46C26 41 18 40 12 41V28c6-1 14 0 20 5z" fill="#FFFDF8"/><path d="M32 46c6-5 14-6 20-5V28c-6-1-14 0-20 5z" fill="#F7F2E9"/></svg>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#2F5650"/><circle cx="32" cy="18.5" r="6" fill="#E7952B"/><path d="M32 45c-6-5-14-6-20-5V27.5c6-1 14 0 20 5z" fill="#FFFBF4"/><path d="M32 45c6-5 14-6 20-5V27.5c-6-1-14 0-20 5z" fill="#FBE4C3"/><path d="M30.6 44.5h2.8v9.5l-1.4-1.6-1.4 1.6z" fill="#B8949A"/><path d="M9 51c7-3.2 13 1.6 20-.6M35 50.4c7-2.2 13 2.6 20-.6" fill="none" stroke="#E7952B" stroke-width="2.2" stroke-linecap="round"/></svg>
         <span class="logo-text">A Faith They See<small>Church &amp; Family Life</small></span>
       </a>
       <nav class="nav" aria-label="Main">
@@ -39,8 +39,8 @@
     <section class="page-head">
       <div class="container">
         <p class="eyebrow">Design system</p>
-        <h1>Daylight, real life, and reverent words</h1>
-        <p class="lead">Think of a high-quality Christian family magazine. Reverence lives in the words; warmth lives in the visuals.</p>
+        <h1>A painted storybook, made for worship</h1>
+        <p class="lead">Everything here grows out of David’s hand-painted artwork: warm cream paper, flowing teal, gold and lavender ribbons, leaf sprigs and families gathered close. Reverence lives in the words and the Scripture; warmth lives in the paint.</p>
         <nav aria-label="On this page" style="margin-top:20px">
           <ul class="email-toc">
             <li><a href="#palette">Palette</a></li>
@@ -55,21 +55,27 @@
     </section>
 
     <!-- PALETTE -->
-    <section class="section section--paper" id="palette" aria-labelledby="palette-h">
+    <section class="section section--art" id="palette" aria-labelledby="palette-h">
       <div class="container">
         <h2 id="palette-h">Palette</h2>
-        <p class="muted measure">CSS variables in <code>assets/css/site.css</code>. Tomato is for primary buttons only. White on #D9573B measures about 3.9:1, so buttons use the brief's darkened #C44A2F (about 4.8:1, passes AA).</p>
+        <p class="muted measure">CSS variables in <code>assets/css/site.css</code>. Every accent was sampled from the paintings with Pillow (dominant-colour clustering per panel), then deepened only where text needs WCAG AA. Read is teal, Sing is gold, Pray is lavender, exactly as in the triptych.</p>
         <div class="swatches" style="margin-top:24px">
-          <div class="swatch"><div class="swatch__chip" style="background:#F7F2E9"></div><div class="swatch__info"><b>Linen</b><code>--linen #F7F2E9</code><span>Page background</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#FFFDF8"></div><div class="swatch__info"><b>Paper</b><code>--paper #FFFDF8</code><span>Cards and form panels</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#1F2A2E"></div><div class="swatch__info"><b>Ink</b><code>--ink #1F2A2E</code><span>Body text and headings</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#4A5559"></div><div class="swatch__info"><b>Ink soft</b><code>--ink-soft #4A5559</code><span>Secondary text</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#4B5D3A"></div><div class="swatch__info"><b>Olive</b><code>--olive #4B5D3A</code><span>Wordmark, section labels, Door 1 accent</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#D9573B"></div><div class="swatch__info"><b>Tomato</b><code>--tomato #D9573B</code><span>Every primary button, and nothing else</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#C44A2F"></div><div class="swatch__info"><b>Tomato (button fill)</b><code>--tomato-btn #C44A2F</code><span>AA-safe fill with white 600-weight text</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#F2B441"></div><div class="swatch__info"><b>Honey</b><code>--honey #F2B441</code><span>Highlights, progress bars, the "Night" badge</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#9CC3D5"></div><div class="swatch__info"><b>Sky</b><code>--sky #9CC3D5</code><span>Kids' printables, Door 2 accent</span></div></div>
-          <div class="swatch"><div class="swatch__chip" style="background:#E4DCCB"></div><div class="swatch__info"><b>Line</b><code>--line #E4DCCB</code><span>Rules and borders</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#FCF4E6"></div><div class="swatch__info"><b>Cream</b><code>--cream #FCF4E6</code><span>Page ground: the painting’s paper, lifted</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#FFFBF4"></div><div class="swatch__info"><b>Paper</b><code>--paper #FFFBF4</code><span>Cards and panels</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#FBE4C3"></div><div class="swatch__info"><b>Art paper</b><code>--paper-art #FBE4C3</code><span>Bands and footer. Sampled: triptych ground #FBE1BC</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#2B2019"></div><div class="swatch__info"><b>Ink</b><code>--ink #2B2019</code><span>Text, 14.5:1 on cream. From the painted hair</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#5F4C3F"></div><div class="swatch__info"><b>Ink soft</b><code>--ink-soft #5F4C3F</code><span>Secondary text, 7.4:1</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#2F5650"></div><div class="swatch__info"><b>Teal</b><code>--teal #2F5650</code><span>Read. Sampled #335751 (Read panel)</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#1F3D39"></div><div class="swatch__info"><b>Teal deep</b><code>--teal-deep #1F3D39</code><span>Scripture bands, banner</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#E7952B"></div><div class="swatch__info"><b>Gold</b><code>--gold #E7952B</code><span>Sing. Sampled #E7952B (Sing panel). Ink text only</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#8A5514"></div><div class="swatch__info"><b>Gold ink</b><code>--gold-ink #8A5514</code><span>Gold-toned text, 5.7:1</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#9B717B"></div><div class="swatch__info"><b>Lavender</b><code>--lav #9B717B</code><span>Pray. Sampled #9B717B (Pray panel)</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#6E4C59"></div><div class="swatch__info"><b>Lavender ink</b><code>--lav-ink #6E4C59</code><span>Pray labels with white text, 7.4:1</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#AC5033"></div><div class="swatch__info"><b>Terracotta</b><code>--terra #AC5033</code><span>Ribbons and leaves. Sampled #AC5033</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#A84B2F"></div><div class="swatch__info"><b>Terracotta button</b><code>--terra-btn #A84B2F</code><span>Primary buttons, white text 5.7:1</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#525838"></div><div class="swatch__info"><b>Olive</b><code>--olive #525838</code><span>Sweaters and leaves. Sampled #525838</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#283454"></div><div class="swatch__info"><b>Night</b><code>--night #283454</code><span>The bedtime window</span></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:#EBD8BB"></div><div class="swatch__info"><b>Line</b><code>--line #EBD8BB</code><span>Hairlines and borders</span></div></div>
         </div>
       </div>
     </section>
@@ -78,50 +84,62 @@
     <section class="section" id="type" aria-labelledby="type-h">
       <div class="container">
         <h2 id="type-h">Type</h2>
-        <p class="muted measure">Fraunces (soft serif, 600–700, optical sizing) for headlines. Inter (400/500/600) for body. No script fonts.</p>
+        <p class="muted measure">Fraunces with its SOFT axis at 100 for headlines: rounded, storybook terminals that still feel classic. Fraunces italic for Scripture, sub-lines and prayers. Nunito Sans (400–800) for body: warm, round and very legible. No script fonts.</p>
         <div class="type-specimen" style="margin-top:24px">
-          <div><span class="spec">Eyebrow · Inter 600 · 13px · 0.08em · olive</span><p class="eyebrow" style="margin:0">Free · The 12-Night Family Table Challenge</p></div>
-          <div><span class="spec">H1 · Fraunces 700 · 34–40px mobile, 44–56px desktop · leading 1.05</span><p style="margin:0;font-family:var(--font-head);font-weight:700;font-size:clamp(34px,4.6vw,56px);line-height:1.05;letter-spacing:-.02em">Phones down. Bible open.</p></div>
-          <div><span class="spec">H2 · Fraunces 650 · 27–38px</span><p style="margin:0;font-family:var(--font-head);font-weight:650;font-size:clamp(27px,5.6vw,38px);line-height:1.12">The best seat in church is next to you.</p></div>
-          <div><span class="spec">Subhead · Fraunces 600 · 20–26px · olive</span><p style="margin:0;font-family:var(--font-head);font-weight:600;font-size:clamp(20px,4.6vw,26px);color:var(--olive)">Make God's Word part of their childhood.</p></div>
-          <div><span class="spec">Body · Inter 400 · 17–18px · line height 1.55</span><p style="margin:0" class="measure">Kids learn faith by watching it. At the table, in the pew, at bedtime. We'll help your family make it normal, 15 minutes at a time.</p></div>
-          <div><span class="spec">Small · Inter 400 · 14.5px · ink soft</span><p class="micro" style="margin:0">Free. One short email a night for 12 nights. Unsubscribe anytime.</p></div>
+          <div><span class="spec">Eyebrow · Nunito Sans 800 · 13px · 0.12em · teal · leaf sprig</span><p class="eyebrow" style="margin:0">Free · The 12-Night Family Table Challenge</p></div>
+          <div><span class="spec">H1 · Fraunces 600 SOFT 100 · 36–44px mobile, 48–62px desktop · leading 1.04</span><p style="margin:0;font-family:var(--font-head);font-variation-settings:'SOFT' 100;font-weight:600;font-size:clamp(36px,4.8vw,62px);line-height:1.04;letter-spacing:-.02em">Phones down. Bible open.</p></div>
+          <div><span class="spec">H2 · Fraunces 600 SOFT 100 · 28–42px</span><p style="margin:0;font-family:var(--font-head);font-variation-settings:'SOFT' 100;font-weight:600;font-size:clamp(28px,5.6vw,42px);line-height:1.1">The best seat in church is next to you.</p></div>
+          <div><span class="spec">Subhead · Fraunces italic 500 · 21–27px · teal</span><p style="margin:0;font-family:var(--font-head);font-variation-settings:'SOFT' 100;font-style:italic;font-weight:500;font-size:clamp(21px,4.4vw,27px);color:var(--teal)">Make God’s Word part of their childhood.</p></div>
+          <div><span class="spec">Scripture · Fraunces italic · gradient ribbon rule · reference in caps</span><p class="scripture" style="margin:0;max-width:640px">“Oh, magnify the LORD with me, and let us exalt his name together!”<cite>Psalm 34:3</cite></p></div>
+          <div><span class="spec">Body · Nunito Sans 400 · 17–18px · line height 1.6</span><p style="margin:0" class="measure">Kids learn faith by watching it. At the table, in the pew, at bedtime. We’ll help your family read, sing and pray together, 15 minutes at a time.</p></div>
+          <div><span class="spec">Small · Nunito Sans 400 · 14.5px · ink soft</span><p class="micro" style="margin:0">Free. One short email a night for 12 nights. Unsubscribe anytime.</p></div>
         </div>
       </div>
     </section>
 
     <!-- COMPONENTS -->
     <!-- ILLUSTRATION -->
-    <section class="section section--paper" id="illustration" aria-labelledby="ill-h">
+    <section class="section" id="illustration" aria-labelledby="ill-h">
       <div class="container">
-        <h2 id="ill-h">Illustration</h2>
-        <p class="muted measure">One family of artwork across the site. The <b>Read. Sing. Pray.</b> set (at home) is drawn in the same warm style as the <b>We Worship Together</b> church illustrations: cream walls, honey lamp and window light, sage, slate blue and rosy blush, no outlines, closed or downcast eyes, and families grouped close. Scenes ship as WebP at 480, 800 and 1200 px (SVG masters in <code>assets/img/art/</code>); spots are light SVGs.</p>
-        <h3 class="art-set-h">Together: at home and at church</h3>
-        <div class="art-pair">
-          <figure class="art-tile"><img src="../assets/img/art/rsp-hero-table-800.webp" srcset="../assets/img/art/rsp-hero-table-480.webp 480w, ../assets/img/art/rsp-hero-table-800.webp 800w, ../assets/img/art/rsp-hero-table-1200.webp 1200w" sizes="(min-width: 900px) 540px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Illustration: a family of five round the kitchen table with the open Bible."><figcaption><b>At home</b> rsp-hero-table · Read. Sing. Pray.</figcaption></figure>
-          <figure class="art-tile"><picture><source type="image/webp" srcset="../assets/img/photo/church-pew-480.webp 480w, ../assets/img/photo/church-pew-800.webp 800w, ../assets/img/photo/church-pew-1200.webp 1200w" sizes="(min-width: 900px) 540px, 92vw"><img src="../assets/img/photo/church-pew-800.jpg" width="800" height="598" loading="lazy" decoding="async" alt="Illustration: a family side by side in a sunlit church pew, singing together."></picture><figcaption><b>At church</b> church-pew · We Worship Together</figcaption></figure>
-        </div>
-        <h3 class="art-set-h">Read. Sing. Pray. scenes</h3>
+        <h2 id="ill-h">The paintings</h2>
+        <p class="muted measure">David’s hand-painted storybook artwork is the whole visual style. Families are gathered close, faces soft, light warm. Use the paintings whole or in careful crops (object-fit with a set focal point), never stretched, never with faces cut, and never beside drawn vector people. Frame them with the deckled painted edge or a paper mat.</p>
+        <h3 class="art-set-h">The centrepiece: Read. Sing. Pray.</h3>
         <div class="art-grid">
-          <figure class="art-tile"><img src="../assets/img/art/rsp-film-poster-800.webp" srcset="../assets/img/art/rsp-film-poster-480.webp 480w, ../assets/img/art/rsp-film-poster-800.webp 800w, ../assets/img/art/rsp-film-poster-1200.webp 1200w" sizes="(min-width: 1120px) 360px, (min-width: 700px) 30vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="Illustrated film poster: a family praying at the table at dusk under the words read. sing. pray."><figcaption><b>rsp-film-poster</b> Film poster and the base for OG images and pins (16:9).</figcaption></figure>
-          <figure class="art-tile"><img src="../assets/img/art/rsp-sing-800.webp" srcset="../assets/img/art/rsp-sing-480.webp 480w, ../assets/img/art/rsp-sing-800.webp 800w, ../assets/img/art/rsp-sing-1200.webp 1200w" sizes="(min-width: 1120px) 360px, (min-width: 700px) 30vw, 92vw" width="1200" height="900" loading="lazy" decoding="async" alt="Illustration: a family singing from a hymnal while dad plays guitar."><figcaption><b>rsp-sing</b> The Sing step and the hub’s At home card (4:3).</figcaption></figure>
-          <figure class="art-tile"><img src="../assets/img/art/rsp-pray-800.webp" srcset="../assets/img/art/rsp-pray-480.webp 480w, ../assets/img/art/rsp-pray-800.webp 800w, ../assets/img/art/rsp-pray-1200.webp 1200w" sizes="(min-width: 1120px) 360px, (min-width: 700px) 30vw, 92vw" width="1200" height="900" loading="lazy" decoding="async" alt="Illustration: a mother and two children bowed in bedtime prayer under a quilt."><figcaption><b>rsp-pray</b> The Pray step, /prayers hero and bedtime content (4:3).</figcaption></figure>
-          <figure class="art-tile"><img src="../assets/img/art/rsp-read-close-800.webp" srcset="../assets/img/art/rsp-read-close-480.webp 480w, ../assets/img/art/rsp-read-close-800.webp 800w, ../assets/img/art/rsp-read-close-1200.webp 1200w" sizes="(min-width: 1120px) 360px, (min-width: 700px) 30vw, 92vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Illustration: a parent’s and a child’s hands following a line in an open Bible."><figcaption><b>rsp-read-close</b> The Read step and Night card thumbnails (1:1).</figcaption></figure>
-          <figure class="art-tile"><img src="../assets/img/art/rsp-grandparent-800.webp" srcset="../assets/img/art/rsp-grandparent-480.webp 480w, ../assets/img/art/rsp-grandparent-800.webp 800w, ../assets/img/art/rsp-grandparent-1200.webp 1200w" sizes="(min-width: 1120px) 360px, (min-width: 700px) 30vw, 92vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Illustration: a grandmother with her grandson holding a prayer card."><figcaption><b>rsp-grandparent</b> Grandparent prayers and the Grandparent Pack (1:1).</figcaption></figure>
-          <figure class="art-tile"><img src="../assets/img/art/rsp-sticker-800.webp" srcset="../assets/img/art/rsp-sticker-480.webp 480w, ../assets/img/art/rsp-sticker-800.webp 800w, ../assets/img/art/rsp-sticker-1200.webp 1200w" sizes="(min-width: 1120px) 360px, (min-width: 700px) 30vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration: the Read. Sing. Pray. sticker sheet on a wooden table."><figcaption><b>rsp-sticker</b> Reward ladder: the sticker sheet (16:9).</figcaption></figure>
-          <figure class="art-tile art-tile--tall"><img src="../assets/img/art/rsp-bookmark-mock-800.webp" srcset="../assets/img/art/rsp-bookmark-mock-480.webp 480w, ../assets/img/art/rsp-bookmark-mock-800.webp 800w" sizes="(min-width: 1120px) 360px, (min-width: 700px) 30vw, 92vw" width="800" height="1422" loading="lazy" decoding="async" alt="Illustration: the green Read. Sing. Pray. bookmark resting on an open Bible."><figcaption><b>rsp-bookmark-mock</b> Reward ladder and /bookmarks: the bookmark (9:16).</figcaption></figure>
+          <figure class="art-tile art-tile--wide art-tile--cover"><picture><source type="image/webp" srcset="../assets/img/paint/central-480.webp 480w, ../assets/img/paint/central-800.webp 800w, ../assets/img/paint/central-1200.webp 1200w" sizes="(min-width: 1170px) 1080px, 92vw"><img src="../assets/img/paint/central-800.jpg" srcset="../assets/img/paint/central-480.jpg 480w, ../assets/img/paint/central-800.jpg 800w, ../assets/img/paint/central-1200.jpg 1200w" sizes="(min-width: 1170px) 1080px, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="Painting in three panels: a family reading the Bible, a family singing from a hymnal and a family praying around a candle, joined by flowing ribbons."></picture><figcaption><b>central · hub and /tonight heroes, OG images, slide</b>Three families of different ethnicities reading, singing and praying, joined by teal, gold and lavender ribbons.</figcaption></figure>
+          <figure class="art-tile art-tile--panel"><picture><source type="image/webp" srcset="../assets/img/paint/central-panel-read-480.webp"><img src="../assets/img/paint/central-panel-read-480.jpg" width="480" height="720" loading="lazy" decoding="async" alt="The reading family: How it works, bookmarks, stickers."></picture><figcaption><b>central-panel-read · Read</b>The reading family: How it works, bookmarks, stickers.</figcaption></figure>
+          <figure class="art-tile art-tile--panel"><picture><source type="image/webp" srcset="../assets/img/paint/central-panel-sing-480.webp"><img src="../assets/img/paint/central-panel-sing-480.jpg" width="480" height="720" loading="lazy" decoding="async" alt="The singing family: How it works, stickers, the friends callout."></picture><figcaption><b>central-panel-sing · Sing</b>The singing family: How it works, stickers, the friends callout.</figcaption></figure>
+          <figure class="art-tile art-tile--panel"><picture><source type="image/webp" srcset="../assets/img/paint/central-panel-pray-480.webp"><img src="../assets/img/paint/central-panel-pray-480.jpg" width="480" height="720" loading="lazy" decoding="async" alt="The praying family: How it works, prayer notes, stickers."></picture><figcaption><b>central-panel-pray · Pray</b>The praying family: How it works, prayer notes, stickers.</figcaption></figure>
         </div>
-        <h3 class="art-set-h">Spot illustrations</h3>
-        <div class="art-grid art-grid--spots">
-          <figure class="art-tile art-tile--spot"><img src="../assets/img/art/spot-basket.svg" width="320" height="320" loading="lazy" decoding="async" alt="Phones in a woven basket."><figcaption><b>spot-basket</b> Phones away</figcaption></figure>
-          <figure class="art-tile art-tile--spot"><img src="../assets/img/art/spot-bible.svg" width="320" height="320" loading="lazy" decoding="async" alt="An open Bible with a ribbon."><figcaption><b>spot-bible</b> Read</figcaption></figure>
-          <figure class="art-tile art-tile--spot"><img src="../assets/img/art/spot-hymnal.svg" width="320" height="320" loading="lazy" decoding="async" alt="An open hymnal with rising notes."><figcaption><b>spot-hymnal</b> Sing</figcaption></figure>
-          <figure class="art-tile art-tile--spot"><img src="../assets/img/art/spot-praying-hands.svg" width="320" height="320" loading="lazy" decoding="async" alt="Hands folded in prayer."><figcaption><b>spot-praying-hands</b> Pray</figcaption></figure>
+        <p class="small muted" style="margin-top:12px">The panels are cut along the painted cream gutters of the triptych (not straight thirds), so no neighbouring hair or ribbon leaks into a panel.</p>
+        <h3 class="art-set-h">The family scenes</h3>
+        <div class="art-grid">
+          <figure class="art-tile art-tile--cover"><picture><source type="image/webp" srcset="../assets/img/paint/table-bible-480.webp 480w, ../assets/img/paint/table-bible-800.webp 800w" sizes="(min-width: 700px) 360px, 92vw"><img src="../assets/img/paint/table-bible-800.jpg" srcset="../assets/img/paint/table-bible-480.jpg 480w, ../assets/img/paint/table-bible-800.jpg 800w" sizes="(min-width: 700px) 360px, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="An open Bible and hymn sheet in the foreground; the family praying in lamplight behind."></picture><figcaption><b>table-bible · emails, film poster, quiet nights</b>An open Bible and hymn sheet in the foreground; the family praying in lamplight behind.</figcaption></figure>
+          <figure class="art-tile art-tile--cover"><picture><source type="image/webp" srcset="../assets/img/paint/bedtime-prayer-480.webp 480w, ../assets/img/paint/bedtime-prayer-800.webp 800w" sizes="(min-width: 700px) 360px, 92vw"><img src="../assets/img/paint/bedtime-prayer-800.jpg" srcset="../assets/img/paint/bedtime-prayer-480.jpg 480w, ../assets/img/paint/bedtime-prayer-800.jpg 800w" sizes="(min-width: 700px) 360px, 92vw" width="800" height="600" loading="lazy" decoding="async" alt="A mother praying with her son and daughter at bedtime."></picture><figcaption><b>bedtime-prayer · prayer sections, /prayers hero</b>A mother praying with her son and daughter at bedtime.</figcaption></figure>
+          <figure class="art-tile art-tile--cover"><picture><source type="image/webp" srcset="../assets/img/paint/reading-evening-480.webp 480w, ../assets/img/paint/reading-evening-800.webp 800w" sizes="(min-width: 700px) 360px, 92vw"><img src="../assets/img/paint/reading-evening-800.jpg" srcset="../assets/img/paint/reading-evening-480.jpg 480w, ../assets/img/paint/reading-evening-800.jpg 800w" sizes="(min-width: 700px) 360px, 92vw" width="800" height="533" loading="lazy" decoding="async" alt="A family of five reading the Bible at the evening table."></picture><figcaption><b>reading-evening · hub door, reading sections</b>A family of five reading the Bible at the evening table.</figcaption></figure>
+          <figure class="art-tile art-tile--cover"><picture><source type="image/webp" srcset="../assets/img/paint/reading-day-480.webp 480w, ../assets/img/paint/reading-day-800.webp 800w" sizes="(min-width: 700px) 360px, 92vw"><img src="../assets/img/paint/reading-day-800.jpg" srcset="../assets/img/paint/reading-day-480.jpg 480w, ../assets/img/paint/reading-day-800.jpg 800w" sizes="(min-width: 700px) 360px, 92vw" width="800" height="533" loading="lazy" decoding="async" alt="The same family reading together on a sunny morning."></picture><figcaption><b>reading-day · 12 nights, reading sections</b>The same family reading together on a sunny morning.</figcaption></figure>
+          <figure class="art-tile art-tile--cover"><picture><source type="image/webp" srcset="../assets/img/paint/grandmother-480.webp 480w, ../assets/img/paint/grandmother-800.webp 800w" sizes="(min-width: 700px) 360px, 92vw"><img src="../assets/img/paint/grandmother-800.jpg" srcset="../assets/img/paint/grandmother-480.jpg 480w, ../assets/img/paint/grandmother-800.jpg 800w" sizes="(min-width: 700px) 360px, 92vw" width="800" height="1000" loading="lazy" decoding="async" alt="A grandmother holding her grandchild, who holds a certificate."></picture><figcaption><b>grandmother · grandparent edition, certificate</b>A grandmother holding her grandchild, who holds a certificate.</figcaption></figure>
+          <figure class="art-tile art-tile--cover"><picture><source type="image/webp" srcset="../assets/img/paint/hands-on-bible-480.webp 480w, ../assets/img/paint/hands-on-bible-800.webp 800w" sizes="(min-width: 700px) 360px, 92vw"><img src="../assets/img/paint/hands-on-bible-800.jpg" srcset="../assets/img/paint/hands-on-bible-480.jpg 480w, ../assets/img/paint/hands-on-bible-800.jpg 800w" sizes="(min-width: 700px) 360px, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="An adult hand and a child’s hand on an open Bible."></picture><figcaption><b>hands-on-bible · Night 1 card, cards, print</b>An adult hand and a child’s hand on an open Bible.</figcaption></figure>
         </div>
+        <h3 class="art-set-h">At church: We Worship Together</h3>
+        <div class="art-pair">
+          <figure class="art-tile art-tile--cover wwt-art"><picture><source type="image/webp" srcset="../assets/img/photo/church-pew-480.webp 480w, ../assets/img/photo/church-pew-800.webp 800w" sizes="(min-width: 700px) 540px, 92vw"><img src="../assets/img/photo/church-pew-800.jpg" srcset="../assets/img/photo/church-pew-480.jpg 480w, ../assets/img/photo/church-pew-800.jpg 800w" sizes="(min-width: 700px) 540px, 92vw" width="800" height="598" loading="lazy" decoding="async" alt="Illustration: a family side by side in a sunlit church pew."></picture><figcaption><b>church-pew (WWT)</b>The church side keeps its WWT illustrations, mounted on the same paper and ribbons so both families of art sit together.</figcaption></figure>
+          <figure class="art-tile art-tile--cover wwt-art"><picture><source type="image/webp" srcset="../assets/img/photo/church-welcome-480.webp 480w, ../assets/img/photo/church-welcome-800.webp 800w" sizes="(min-width: 700px) 540px, 92vw"><img src="../assets/img/photo/church-welcome-800.jpg" srcset="../assets/img/photo/church-welcome-480.jpg 480w, ../assets/img/photo/church-welcome-800.jpg 800w" sizes="(min-width: 700px) 540px, 92vw" width="800" height="603" loading="lazy" decoding="async" alt="Illustration: two families greeting each other in a sunlit church."></picture><figcaption><b>church-welcome (WWT)</b>/why-together and the /sunday thank-you page.</figcaption></figure>
+        </div>
+        <h3 class="art-set-h">Painterly details (assets/img/deco/)</h3>
+        <p class="muted measure">Small SVGs that echo the triptych: ribbons for dividers, section edges and the footer; leaf sprigs for eyebrows and headings; music notes for singing moments; a deckled edge mask for every painting.</p>
+        <div class="deco-row" style="margin-top:14px">
+          <img src="../assets/img/deco/sprig-teal.svg" width="220" height="120" alt="Teal leaf sprig" loading="lazy">
+          <img src="../assets/img/deco/sprig-terra.svg" width="220" height="120" alt="Terracotta leaf sprig" loading="lazy">
+          <img src="../assets/img/deco/sprig-gold.svg" width="220" height="120" alt="Gold leaf sprig" loading="lazy">
+          <img src="../assets/img/deco/sprig-olive.svg" width="220" height="120" alt="Olive leaf sprig" loading="lazy">
+          <img src="../assets/img/deco/notes.svg" width="160" height="80" alt="Music notes on a flowing staff" loading="lazy">
+        </div>
+        <div class="ribbon-divider" style="margin-top:22px" role="img" aria-label="Ribbon divider"></div>
+        <div class="ribbon-divider ribbon-divider--thin" style="margin-top:12px" role="img" aria-label="Thin ribbon divider"></div>
       </div>
     </section>
 
-    <section class="section section--olive-tint" id="components" aria-labelledby="comp-h">
+    <section class="section section--art" id="components" aria-labelledby="comp-h">
       <div class="container">
         <h2 id="comp-h">Components</h2>
 
@@ -172,25 +190,24 @@
         </div>
 
         <div class="component">
-          <h3>How it works</h3>
-          <ol class="steps steps--4 steps--art" style="margin-top:0">
-            <li><img class="step-art" src="../assets/img/art/spot-basket.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><p><strong>Phones in the basket.</strong> (Yes, yours too.)</p></li>
-            <li><img class="step-art" src="../assets/img/art/spot-bible.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><p><strong>Read tonight's story.</strong> 5 minutes.</p></li>
-            <li><img class="step-art" src="../assets/img/art/spot-hymnal.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><p><strong>Sing one song.</strong> We link a recording.</p></li>
-            <li><img class="step-art" src="../assets/img/art/spot-praying-hands.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><p><strong>Pray using the night's card.</strong></p></li>
+          <h3>Read · Sing · Pray trio (How it works)</h3>
+          <ol class="rsp-trio">
+            <li><div class="paint"><picture><source type="image/webp" srcset="../assets/img/paint/central-panel-read-320.webp 320w, ../assets/img/paint/central-panel-read-480.webp 480w" sizes="(min-width: 820px) 340px, 116px"><img src="../assets/img/paint/central-panel-read-480.jpg" width="480" height="720" loading="lazy" decoding="async" alt=""></picture></div><span class="ribbon-label ribbon-label--read">2 · Read</span><p class="h3-like">Read tonight’s story.</p><p>5 minutes.</p></li>
+            <li><div class="paint"><picture><source type="image/webp" srcset="../assets/img/paint/central-panel-sing-320.webp 320w, ../assets/img/paint/central-panel-sing-480.webp 480w" sizes="(min-width: 820px) 340px, 116px"><img src="../assets/img/paint/central-panel-sing-480.jpg" width="480" height="720" loading="lazy" decoding="async" alt=""></picture></div><span class="ribbon-label ribbon-label--sing">3 · Sing</span><p class="h3-like">Sing one song.</p><p>We link the tune.</p></li>
+            <li><div class="paint"><picture><source type="image/webp" srcset="../assets/img/paint/central-panel-pray-320.webp 320w, ../assets/img/paint/central-panel-pray-480.webp 480w" sizes="(min-width: 820px) 340px, 116px"><img src="../assets/img/paint/central-panel-pray-480.jpg" width="480" height="720" loading="lazy" decoding="async" alt=""></picture></div><span class="ribbon-label ribbon-label--pray">4 · Pray</span><p class="h3-like">Pray the night’s card.</p><p>Kids can take a line.</p></li>
           </ol>
         </div>
 
         <div class="component">
           <h3>Night card</h3>
           <article class="night-card" aria-label="Sample Night card" style="margin:0">
-            <figure class="night-card__art"><img src="../assets/img/art/rsp-read-close-480.webp" width="480" height="480" loading="lazy" decoding="async" alt="Illustration: a parent's hand and a child's hand following a line in an open Bible."></figure>
+            <figure class="night-card__art paint"><picture><source type="image/webp" srcset="../assets/img/paint/hands-on-bible-480.webp 480w" sizes="(min-width: 600px) 184px, 108px"><img src="../assets/img/paint/hands-on-bible-480.jpg" srcset="../assets/img/paint/hands-on-bible-480.jpg 480w" sizes="(min-width: 600px) 184px, 108px" width="800" height="800" loading="lazy" decoding="async" alt="Painting: a parent’s hand and a child’s hand on an open Bible."></picture></figure>
             <div class="night-card__top"><span class="night-badge">Night 1</span><span class="night-card__time">about 15 minutes</span></div>
             <p style="font-family:var(--font-head);font-weight:650;font-size:clamp(28px,5vw,38px);line-height:1.2;margin:10px 0 18px">In the Beginning</p>
             <ol class="night-steps">
               <li><span class="label">Read</span><div><p><strong>Genesis 1:1–5</strong></p><p class="muted">Older kids: all of Genesis 1</p></div></li>
               <li><span class="label">Talk</span><div class="q"><p><b>Little kids</b> Who made the world? How did God make it?</p><p><b>Big kids</b> What does this chapter teach about God's power?</p></div></li>
-              <li><span class="label">Sing</span><div><p>"I Sing the Mighty Power of God" <span class="muted">(Isaac Watts)</span></p><div class="hymn-links"><a class="hymn-link" href="../assets/downloads/cfl-original/hymn-day-1-i-sing-the-mighty-power-of-god.pdf"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>Hymn sheet (PDF)</a><a class="hymn-link hymn-link--ghost" href="https://hymnary.org/text/i_sing_the_mighty_power_of_god" target="_blank" rel="noopener noreferrer"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F2A2E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span>Hear the tune<span class="visually-hidden"> on Hymnary.org (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div></div></li>
+              <li><span class="label">Sing</span><div><p>"I Sing the Mighty Power of God" <span class="muted">(Isaac Watts)</span></p><div class="hymn-links"><a class="hymn-link" href="../assets/downloads/cfl-original/hymn-day-1-i-sing-the-mighty-power-of-god.pdf"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFBF4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>Hymn sheet (PDF)</a><a class="hymn-link hymn-link--ghost" href="https://hymnary.org/text/i_sing_the_mighty_power_of_god" target="_blank" rel="noopener noreferrer"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2B2019" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span>Hear the tune<span class="visually-hidden"> on Hymnary.org (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div></div></li>
               <li><span class="label">Pray</span><div><p>Praise God as the Creator. Thank Him for one thing He made today.</p></div></li>
             </ol>
             <p class="night-card__close">That's it. You just led your family in worship.</p>
@@ -251,19 +268,41 @@
         </div>
 
         <div class="component">
-          <h3>Illustration with a soft overlay card</h3>
-          <figure class="photo-card" style="max-width:520px">
-            <img src="../assets/img/art/rsp-hero-table-800.webp" srcset="../assets/img/art/rsp-hero-table-480.webp 480w, ../assets/img/art/rsp-hero-table-800.webp 800w, ../assets/img/art/rsp-hero-table-1200.webp 1200w" sizes="(min-width: 600px) 520px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Illustration: a family of five round the kitchen table, Dad reading aloud from the open Bible while the children lean in.">
-            <figcaption class="photo-card__note photo-card__note--spot" style="position:relative;left:auto;bottom:auto;margin:-40px 14px 0;max-width:none"><img class="note-spot" src="../assets/img/art/spot-bible.svg" width="64" height="64" alt="" loading="lazy" decoding="async"><span><p class="eyebrow">Night 1 · about 15 minutes</p><strong>In the Beginning</strong>Genesis 1:1–5, one hymn, one short prayer.</span></figcaption>
+          <h3>Painting with a caption card beneath (never over the figures)</h3>
+          <figure class="photo-card" style="max-width:560px">
+            <div class="paint"><picture><source type="image/webp" srcset="../assets/img/paint/bedtime-prayer-480.webp 480w, ../assets/img/paint/bedtime-prayer-800.webp 800w" sizes="(min-width: 600px) 560px, 92vw"><img src="../assets/img/paint/bedtime-prayer-800.jpg" srcset="../assets/img/paint/bedtime-prayer-480.jpg 480w, ../assets/img/paint/bedtime-prayer-800.jpg 800w" sizes="(min-width: 600px) 560px, 92vw" width="800" height="600" loading="lazy" decoding="async" alt="Painting: a mother and two children praying at bedtime."></picture></div>
+            <figcaption class="photo-card__note photo-card__note--spot"><picture><source type="image/webp" srcset="../assets/img/paint/central-panel-pray-320.webp"><img class="note-spot" src="../assets/img/paint/central-panel-pray-320.jpg" width="64" height="64" alt="" loading="lazy" decoding="async"></picture><span><span class="eyebrow">A night prayer for our family</span><strong>“Keep us safe as we sleep.”</strong>Psalm 4:8</span></figcaption>
           </figure>
+        </div>
+
+        <div class="component">
+          <h3>Ribbon labels</h3>
+          <div class="btn-row"><span class="ribbon-label ribbon-label--read">Read</span><span class="ribbon-label ribbon-label--sing">Sing</span><span class="ribbon-label ribbon-label--pray">Pray</span><span class="ribbon-label ribbon-label--terra">At home</span><span class="ribbon-label ribbon-label--olive">At church</span><span class="night-badge">Night 1</span></div>
+        </div>
+
+        <div class="component">
+          <h3>Painted frames</h3>
+          <div class="art-pair">
+            <figure class="paint"><picture><source type="image/webp" srcset="../assets/img/paint/reading-evening-480.webp 480w, ../assets/img/paint/reading-evening-800.webp 800w" sizes="(min-width: 700px) 520px, 92vw"><img src="../assets/img/paint/reading-evening-800.jpg" srcset="../assets/img/paint/reading-evening-480.jpg 480w, ../assets/img/paint/reading-evening-800.jpg 800w" sizes="(min-width: 700px) 520px, 92vw" width="800" height="533" loading="lazy" decoding="async" alt=""></picture><figcaption>.paint: deckled edge and a warm shadow</figcaption></figure>
+            <figure class="paint paint--mat paint--tilt"><picture><source type="image/webp" srcset="../assets/img/paint/grandmother-480.webp 480w, ../assets/img/paint/grandmother-800.webp 800w" sizes="(min-width: 700px) 520px, 92vw"><img src="../assets/img/paint/grandmother-800.jpg" srcset="../assets/img/paint/grandmother-480.jpg 480w, ../assets/img/paint/grandmother-800.jpg 800w" sizes="(min-width: 700px) 520px, 92vw" width="800" height="1000" loading="lazy" decoding="async" alt=""></picture><figcaption>.paint.paint--mat.paint--tilt: a print on a paper mount</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="component">
+          <h3>Bridge card with a painting</h3>
+          <div class="bridge bridge--art">
+            <div class="bridge-art"><picture><source type="image/webp" srcset="../assets/img/paint/hands-on-bible-480.webp 480w" sizes="180px"><img src="../assets/img/paint/hands-on-bible-480.jpg" srcset="../assets/img/paint/hands-on-bible-480.jpg 480w" sizes="180px" width="800" height="800" loading="lazy" decoding="async" alt=""></picture></div>
+            <div><p class="h3-like" style="color:var(--paper);margin:0 0 6px">Want to make prayer a nightly habit?</p><p>Try the 12-Night Family Table Challenge.</p></div>
+            <a class="btn btn-primary" href="../tonight/">Start Night 1 tonight <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="quote-band on-dark" aria-label="Quote band sample">
       <div class="container">
-        <p class="eyebrow">Quote band · olive with paper text</p>
-        <blockquote><p>Let them hear you sing. Let them see you pray. Let them grow up worshiping with you.</p></blockquote>
+        <p class="eyebrow">Scripture band · teal deep, painted ribbons top and bottom</p>
+        <blockquote><p>“Oh, magnify the LORD with me, and let us exalt his name together!”</p><cite>Psalm 34:3</cite></blockquote>
       </div>
     </section>
 
